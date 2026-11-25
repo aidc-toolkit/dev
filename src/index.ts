@@ -15,5 +15,7 @@
  * limitations under the License.
  */
 
+export * from "./version.js";
+
 export * from "./eslint-config-template.js";
 export * from "./tsup-config-template.js";
