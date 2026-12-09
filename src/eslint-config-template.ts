@@ -105,7 +105,6 @@ const overrideRecommendedConfig: ConfigObject = {
         "@stylistic/list-style": ["error", {
             empty: "never",
             singleLine: {
-                spacing: "never",
                 maxItems: 20
             }
         }],
